@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:">
+<title>Lumen</title>
+<style>/*STYLE*/</style>
+</head>
+<body>
+<header id="strip" class="drag">
+  <button id="tab-search" class="square" aria-haspopup="menu"></button>
+  <div id="tabs" role="tablist"></div>
+  <button id="new-tab" class="round"></button>
+  <span class="gap"></span>
+  <div id="controls"><button id="min"></button><button id="max"></button><button id="quit"></button></div>
+</header>
+<nav id="bar">
+  <button id="back" class="round"></button>
+  <button id="forward" class="round"></button>
+  <button id="reload" class="round"></button>
+  <form id="where">
+    <button id="site" type="button" aria-haspopup="menu"></button>
+    <input id="address" type="text">
+    <button id="zoom" type="button" hidden></button>
+    <button id="star" type="button" class="round small"></button>
+  </form>
+  <button id="loads" class="round" hidden></button>
+  <span id="private" hidden></span>
+  <button id="menu" class="round" aria-haspopup="menu"></button>
+</nav>
+<nav id="marks" hidden></nav>
+<section id="page" tabindex="-1"></section>
+<div id="suggest" class="over" role="listbox" hidden></div>
+<form id="find" class="over" role="search" hidden>
+  <input id="find-text" type="text" autocomplete="off" spellcheck="false">
+  <output id="find-count"></output><i></i>
+  <button id="find-prev" type="button" class="round small"></button>
+  <button id="find-next" type="button" class="round small"></button>
+  <button id="find-close" type="button" class="round small"></button>
+</form>
+<div id="prompt" class="over" role="alertdialog" hidden></div>
+<div id="toasts" role="status" aria-live="polite"></div>
+<script>/*I18N*/</script>
+<script>/*BASE*/</script>
+<script>/*PAGES*/</script>
+<script>/*APP*/</script>
+</body>
+</html>
