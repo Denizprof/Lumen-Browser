@@ -49,7 +49,7 @@ const TEXT = {
     range: "Time range", hour: "Last hour", day: "Last 24 hours", week: "Last 7 days", month: "Last 4 weeks", all: "All time",
     cookies: "Cookies and site data (signs you out)", cache: "Cached files", downloadList: "Download list (files stay)", clear: "Clear selected",
     about: "About", version: v => `Lumen ${v}. Bookmarks, history and settings stay on this computer.`,
-    credit: "Lumen by Denizprof, github.com/Denizprof/lumen. Free software under the GNU GPL v3, without warranty.",
+    credit: "Lumen by Denizprof, github.com/Denizprof/Lumen-Browser. Free software under the GNU GPL v3, without warranty.",
     asks: { microphone: "use your microphone", camera: "use your camera", location: "know your location", notifications: "send notifications", sensors: "read motion sensors", clipboard: "read the clipboard", downloads: "download several files", files: "edit files on your computer", fonts: "list your installed fonts", midi: "use MIDI devices", windows: "arrange windows on your screens" },
     wants: (site, what) => `${site} wants to ${what}.`, allow: "Allow", deny: "Block",
     n: {
@@ -106,7 +106,7 @@ const TEXT = {
     range: "Zaman aralığı", hour: "Son bir saat", day: "Son 24 saat", week: "Son 7 gün", month: "Son 4 hafta", all: "Tüm zamanlar",
     cookies: "Çerezler ve site verileri (oturumların kapanır)", cache: "Önbellekteki dosyalar", downloadList: "İndirme listesi (dosyalar kalır)", clear: "Seçilenleri temizle",
     about: "Hakkında", version: v => `Lumen ${v}. Yer imlerin, geçmişin ve ayarların bu bilgisayarda kalır.`,
-    credit: "Lumen by Denizprof, github.com/Denizprof/lumen. GNU GPL v3 ile lisanslı özgür yazılım, garantisi yoktur.",
+    credit: "Lumen by Denizprof, github.com/Denizprof/Lumen-Browser. GNU GPL v3 ile lisanslı özgür yazılım, garantisi yoktur.",
     asks: { microphone: "mikrofonunu kullanmak", camera: "kameranı kullanmak", location: "konumunu öğrenmek", notifications: "bildirim göndermek", sensors: "hareket sensörlerini okumak", clipboard: "panoyu okumak", downloads: "birden çok dosya indirmek", files: "bilgisayarındaki dosyaları düzenlemek", fonts: "yüklü yazı tiplerini listelemek", midi: "MIDI aygıtlarını kullanmak", windows: "ekranlarında pencere yerleştirmek" },
     wants: (site, what) => `${site} ${what} istiyor.`, allow: "İzin ver", deny: "Engelle",
     n: {

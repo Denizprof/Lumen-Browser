@@ -6,7 +6,7 @@ rust-version = "1.82"
 description = "A light Windows browser that puts idle tabs to sleep"
 license = "GPL-3.0-only"
 authors = ["Denizprof"]
-repository = "https://github.com/Denizprof/lumen"
+repository = "https://github.com/Denizprof/Lumen-Browser"
 build = "build.rs"
 
 [dependencies]
